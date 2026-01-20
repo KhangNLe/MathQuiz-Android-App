@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MathQuiz</string>
+    <string name="question_text">%1$s</string>
+    <string name="answer_num"></string>
+    <string name="your_score">%1$d / %2$d</string>
+    <string name="time_Left">%1$d</string>
+    <string name="answer_button">Submit</string>
+    <string name="start_button">Begin Quiz</string>
+    <string name="question_hint">Answer</string>
+    <string name="end_quiz_message">The quiz is finished, your accuracy is: %1$.2f%%</string>
+    <string name="no_answer_attempt">You did not attempt to answer any question :(</string>
+    <string name="end_button">End</string>
+    <string name="menu_info">About</string>
+    <string name="about">MathQuiz %1$s</string>
+    <string name="about_msg">Let see how many questions can you get it right!\nCreated by
+        KL</string>
+</resources>
